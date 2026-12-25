@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Dandi Biyo League: flick, strike and measure in Nepal's traditional stick game." />
+    <meta name="theme-color" content="#143029" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="canonical" href="https://subashsth.github.io/dandi-biyo-league/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="डण्डी बियो: Dandi Biyo League" />
+    <meta property="og:description" content="Play Nepal's traditional stick game in 3D, from Chitwan to Lo Manthang." />
+    <meta property="og:url" content="https://subashsth.github.io/dandi-biyo-league/" />
+    <meta property="og:image" content="https://subashsth.github.io/dandi-biyo-league/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A batter with a stick on his shoulder in front of a white stupa in Kathmandu" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Dandi Biyo League</title>
+  </head>
+  <body>
+    <div id="stage" aria-hidden="true"></div>
+
+    <main id="ui" data-screen="menu">
+      <section id="menu" aria-labelledby="title">
+        <h1 id="title"><span lang="ne">डण्डी बियो</span> <span class="latin">Dandi Biyo League</span></h1>
+        <div id="ground" aria-live="polite">
+          <h2 id="ground-name"></h2>
+          <p id="ground-note"></p>
+          <dl>
+            <div><dt>Target</dt><dd id="ground-target"></dd></div>
+            <div><dt>Your best</dt><dd id="ground-best"></dd></div>
+          </dl>
+          <button id="start" class="main" type="button"></button>
+        </div>
+        <nav id="route" aria-labelledby="route-title">
+          <div class="pick">
+            <p id="route-title">Choose a ground</p>
+            <button id="previous" type="button"></button>
+            <button id="next" type="button"></button>
+          </div>
+          <div id="track"><div>
+          <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path id="line" /><path id="climbed" /></svg>
+          <ol id="ladder"></ol>
+          </div></div>
+        </nav>
+      </section>
+
+      <section id="play" aria-label="Match">
+        <div id="score">
+          <b id="total">0</b>
+          <div>
+            <span id="target"></span>
+            <ol id="turns" aria-label="Turns"></ol>
+          </div>
+        </div>
+        <p id="call" role="status"></p>
+        <p id="hint"></p>
+        <div id="radar" aria-hidden="true"></div>
+      </section>
+
+      <section id="result" aria-labelledby="result-title">
+        <p id="result-ground"></p>
+        <h2 id="result-title" tabindex="-1"></h2>
+        <p class="sum"><b id="result-total"></b><span id="result-target"></span></p>
+        <ol id="result-turns" aria-label="Your five turns"></ol>
+        <p id="result-best"></p>
+        <div class="actions">
+          <button id="primary" class="main" type="button"></button>
+          <button id="again" class="quiet" type="button"></button>
+          <button id="home" class="quiet" type="button"></button>
+        </div>
+      </section>
+
+      <div id="tools">
+        <p id="wind"></p>
+        <button id="quality" type="button"></button>
+        <button id="mute" type="button"></button>
+        <button id="fullscreen" type="button"></button>
+        <button id="quit" type="button"></button>
+      </div>
+
+      <p id="loading" role="status"><span><b id="loading-name"></b><i aria-hidden="true"><u>.</u><u>.</u><u>.</u></i></span></p>
+    </main>
+
+    <noscript>Dandi Biyo League needs JavaScript to run.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
